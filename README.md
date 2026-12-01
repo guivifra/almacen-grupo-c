@@ -1,4 +1,4 @@
-# Almacén · Grupo C
+# Almacén · Grupos C y D
 
 Catálogo de materiales en castellano e inglés, publicado con GitHub Pages. Datos ficticios de `equipment.csv` y reglas del laboratorio v0.2.
 
@@ -42,3 +42,5 @@ El usuario solicitó crear el repositorio y desplegar esta versión en GitHub Pa
 Español: `docs/index.html`. English: `docs/en.html`. Ambas versiones comparten CSV y reglas.
 
 [Guía de prompts en castellano](PROMPTS-ALUMNADO-GRUPO-C.md) · [Student prompt guide in English](PROMPTS-STUDENTS-GROUP-C-EN.md).
+
+Autoría: trabajo conjunto de los grupos C y D.

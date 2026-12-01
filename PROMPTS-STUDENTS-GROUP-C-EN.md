@@ -1,7 +1,9 @@
-# Student prompts: from the lab to the “Warehouse · Group C” website
+# Student prompts: from the lab to the “Warehouse · Groups C and D” website
 
-Version 1.0 · 1 December 2026 · Team C · English edition
+Version 1.1 · 1 December 2026 · Teams C and D · English edition
 
+
+Joint authorship: groups C and D worked on this result. The guide retains the original assignment roles: C handles code and tests; D handles source-based support and assessment feedback. This authorship update does not imply acceptance of a handoff or a grade.
 This guide provides a reproducible sequence for building a warehouse catalog website using the fictional items in `equipment.csv` and publishing it on GitHub Pages. It is not a transcript of the original conversation or evidence that another student has run the tests. Replace bracketed fields with your actual work.
 
 The sequence adapts the eight steps in `process-prompts.md` v0.2. Diagnosing `starter.py` is the lab task; the website is a separate extension. JavaScript tests do not replace verification of the Python code.
@@ -15,7 +17,7 @@ Before consulting the solution, write down your prediction for both roles and an
 Copy this header before each prompt and update it at every stage. A path or link does not replace the contents of a source.
 
 ```text
-TEAM: C
+TEAM: C and D (joint work; specify the team responsible for each stage)
 GOAL: [specific outcome for this stage]
 INPUT VERSIONS: lab v0.2; rules.md v0.2; [current files and version or hash]
 CURRENT RESULT: [contents or attached files; no result if none exists yet]
@@ -121,7 +123,7 @@ Publishable content belongs in docs/ and must use relative paths so that it
 works under /[repository-name]/ on GitHub Pages.
 
 Provide a fully English interface and preserve Spanish with a language
-switcher. Make the layout responsive: “Warehouse · Group C” header, inventory
+switcher. Make the layout responsive: “Warehouse · Groups C and D” header, inventory
 summary, search, role selector, view selector, equipment cards and item-ID
 eligibility check. Include empty states, loading errors, accessible labels
 and visible keyboard focus. Preserve the CSV's original item names and IDs.

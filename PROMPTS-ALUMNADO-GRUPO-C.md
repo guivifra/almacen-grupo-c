@@ -1,7 +1,9 @@
-# Prompts del alumnado: del laboratorio a la web «Almacén · Grupo C»
+# Prompts del alumnado: del laboratorio a la web «Almacén · Grupos C y D»
 
-Versión 1.0 · 1 de diciembre de 2026 · Equipo C
+Versión 1.1 · 1 de diciembre de 2026 · Equipos C y D
 
+
+Autoría conjunta: los grupos C y D han trabajado en este resultado. La guía conserva los roles del encargo original: C se ocupa del código y las pruebas; D, de la ayuda basada en fuentes y los comentarios de evaluación. Esta actualización de autoría no implica la aceptación de un traspaso ni una calificación.
 Esta guía propone una secuencia reproducible para construir una web en castellano con los materiales ficticios de `equipment.csv` y publicarla en GitHub Pages. No es una transcripción de los mensajes originales ni una evidencia de que otro alumno haya ejecutado las pruebas. Adapta los campos entre corchetes a tu trabajo real.
 
 La secuencia adapta los ocho pasos de `process-prompts.md` v0.2. El diagnóstico de `starter.py` pertenece al laboratorio; la web es una ampliación independiente. No sustituyas la verificación del código Python por las pruebas de JavaScript.
@@ -15,7 +17,7 @@ Antes de consultar la solución, escribe tu predicción para ambos roles y un ej
 Copia esta cabecera delante de cada prompt y actualízala en cada etapa. Una ruta o un enlace no sustituyen el contenido de una fuente.
 
 ```text
-TEAM: C
+TEAM: C y D (trabajo conjunto; indicar el equipo responsable de cada etapa)
 GOAL: [resultado concreto de esta etapa]
 INPUT VERSIONS: laboratorio v0.2; rules.md v0.2; [archivos actuales y versión o hash]
 CURRENT RESULT: [contenido o archivos adjuntos; sin resultado si aún no existe]
@@ -121,7 +123,7 @@ compilación. El contenido publicable estará en docs/ y usará rutas relativas
 para funcionar bajo /[nombre-del-repositorio]/ en GitHub Pages.
 
 La interfaz estará íntegramente en castellano y será adaptable a móvil:
-cabecera «Almacén · Grupo C», resumen de inventario, buscador, selector de rol,
+cabecera «Almacén · Grupos C y D», resumen de inventario, buscador, selector de rol,
 selector de vista, tarjetas de materiales y comprobación por identificador.
 Incluye estados vacíos, errores de carga, etiquetas accesibles y foco visible.
 Conserva los nombres e identificadores originales del CSV.
