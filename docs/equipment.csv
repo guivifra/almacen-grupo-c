@@ -1,0 +1,7 @@
+id,label,status,student_allowed,teacher_allowed
+KIT-01,Laptop A,available,1,1
+KIT-02,Camera A,available,0,1
+KIT-03,Laptop B,checked_out,1,1
+KIT-04,Tablet A,maintenance,1,1
+KIT-05,Microphone A,available,1,1
+KIT-06,Router A,maintenance,0,1
