@@ -1,6 +1,6 @@
 # Almacén · Grupo C
 
-Catálogo de materiales en castellano, publicado con GitHub Pages. Datos ficticios de `equipment.csv` y reglas del laboratorio v0.2.
+Catálogo de materiales en castellano e inglés, publicado con GitHub Pages. Datos ficticios de `equipment.csv` y reglas del laboratorio v0.2.
 
 ## Funciones y reglas
 
@@ -36,3 +36,9 @@ GitHub Pages desde la rama `main`, carpeta `/docs`.
 ## Decisión humana
 
 El usuario solicitó crear el repositorio y desplegar esta versión en GitHub Pages el 1 de diciembre de 2026. La aceptación del paquete por el equipo receptor del taller se registra por separado.
+
+## Idiomas y guías
+
+Español: `docs/index.html`. English: `docs/en.html`. Ambas versiones comparten CSV y reglas.
+
+[Guía de prompts en castellano](PROMPTS-ALUMNADO-GRUPO-C.md) · [Student prompt guide in English](PROMPTS-STUDENTS-GROUP-C-EN.md).
